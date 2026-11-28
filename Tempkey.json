@@ -936,5 +936,12 @@
     "password": "rogar",
     "expiresAt": "2026-12-06",
     "allowOffline": true
+  },
+  {
+    "id": "306b4ad29277e384",
+    "username": "uwish",
+    "password": "uwish",
+    "expiresAt": "2027-01-28",
+    "allowOffline": true
   }
 ]
