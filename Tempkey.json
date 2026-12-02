@@ -950,5 +950,12 @@
     "password": "aat",
     "expiresAt": "2026-12-29",
     "allowOffline": true
+  },
+  {
+    "id": "4401a982c6f9fe81",
+    "username": "dato",
+    "password": "dato",
+    "expiresAt": "2027-01-02",
+    "allowOffline": true
   }
 ]
