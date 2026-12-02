@@ -957,5 +957,12 @@
     "password": "dato",
     "expiresAt": "2027-01-02",
     "allowOffline": true
+  },
+  {
+    "id": "ffad5d5a564a06b0",
+    "username": "naf",
+    "password": "naf",
+    "expiresAt": "2026-12-02",
+    "allowOffline": true
   }
 ]
