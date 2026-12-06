@@ -964,5 +964,12 @@
     "password": "dion",
     "expiresAt": "2026-12-26",
     "allowOffline": true
+  },
+  {
+    "id": "411c5b7d2264f39d",
+    "username": "hasbi",
+    "password": "hasbi",
+    "expiresAt": "2026-12-06",
+    "allowOffline": true
   }
 ]
