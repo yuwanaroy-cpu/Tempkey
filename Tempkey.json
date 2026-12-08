@@ -978,5 +978,12 @@
     "password": "leon",
     "expiresAt": "2027-12-07",
     "allowOffline": true
+  },
+  {
+    "id": "3e2cf314585ba9d7",
+    "username": "magang",
+    "password": "magang",
+    "expiresAt": "2027-02-08",
+    "allowOffline": true
   }
 ]
