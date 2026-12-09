@@ -140,13 +140,6 @@
     "allowOffline": true
   },
   {
-    "id": "1a467baecd5d9172",
-    "username": "egi",
-    "password": "egi",
-    "expiresAt": "2026-12-03",
-    "allowOffline": true
-  },
-  {
     "id": "1a46b689ed379746",
     "username": "keira",
     "password": "keira",
@@ -200,13 +193,6 @@
     "username": "dedy",
     "password": "dedy",
     "expiresAt": "2027-02-27",
-    "allowOffline": true
-  },
-  {
-    "id": "2527a10b7b5469b4",
-    "username": "rogar",
-    "password": "rogar",
-    "expiresAt": "2026-12-06",
     "allowOffline": true
   },
   {
@@ -417,13 +403,6 @@
     "username": "mas",
     "password": "bro",
     "expiresAt": "2027-02-09",
-    "allowOffline": true
-  },
-  {
-    "id": "658b401cc370cce8",
-    "username": "legend",
-    "password": "legend",
-    "expiresAt": "2026-11-20",
     "allowOffline": true
   },
   {
