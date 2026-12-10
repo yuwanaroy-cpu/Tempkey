@@ -985,5 +985,12 @@
     "password": "sander2",
     "expiresAt": "2027-01-09",
     "allowOffline": true
+  },
+  {
+    "id": "6d6941eefa8a79e4",
+    "username": "sander3",
+    "password": "sander3",
+    "expiresAt": "2027-01-10",
+    "allowOffline": true
   }
 ]
