@@ -999,5 +999,12 @@
     "password": "muchlis",
     "expiresAt": "2027-03-12",
     "allowOffline": true
+  },
+  {
+    "id": "f215bc737d6b657d",
+    "username": "kurus",
+    "password": "kurus",
+    "expiresAt": "2027-01-14",
+    "allowOffline": true
   }
 ]
