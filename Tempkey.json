@@ -14,13 +14,6 @@
     "allowOffline": true
   },
   {
-    "id": "0377882c06748ddf",
-    "username": "yunda",
-    "password": "yunda",
-    "expiresAt": "2026-12-04",
-    "allowOffline": true
-  },
-  {
     "id": "03debb7f0be372b5",
     "username": "quen",
     "password": "quen",
@@ -102,13 +95,6 @@
     "username": "kumis",
     "password": "kumis",
     "expiresAt": "3026-06-07",
-    "allowOffline": true
-  },
-  {
-    "id": "166ca31f775d99f1",
-    "username": "sugar",
-    "password": "dadi",
-    "expiresAt": "2026-12-10",
     "allowOffline": true
   },
   {
@@ -224,13 +210,6 @@
     "allowOffline": true
   },
   {
-    "id": "2be24be09b11ea91",
-    "username": "onion",
-    "password": "onion",
-    "expiresAt": "2026-11-04",
-    "allowOffline": true
-  },
-  {
     "id": "2d1ea9a92b4434a2",
     "username": "prabu",
     "password": "prabu",
@@ -277,13 +256,6 @@
     "username": "bian",
     "password": "bian",
     "expiresAt": "2027-10-12",
-    "allowOffline": true
-  },
-  {
-    "id": "403d22629e5c972a",
-    "username": "rizki",
-    "password": "rizki123",
-    "expiresAt": "2026-12-06",
     "allowOffline": true
   },
   {
@@ -368,13 +340,6 @@
     "username": "wrida",
     "password": "wrida",
     "expiresAt": "2027-02-28",
-    "allowOffline": true
-  },
-  {
-    "id": "5b7825f8a93c618c",
-    "username": "power",
-    "password": "power",
-    "expiresAt": "2026-11-29",
     "allowOffline": true
   },
   {
@@ -483,13 +448,6 @@
     "allowOffline": true
   },
   {
-    "id": "7c8a138d552c90bc",
-    "username": "dpo",
-    "password": "dpo",
-    "expiresAt": "2026-12-12",
-    "allowOffline": true
-  },
-  {
     "id": "7fff05865b223671",
     "username": "note8",
     "password": "note8",
@@ -539,13 +497,6 @@
     "allowOffline": true
   },
   {
-    "id": "8a4742d2d509bd3b",
-    "username": "ryan",
-    "password": "ryan",
-    "expiresAt": "2026-12-07",
-    "allowOffline": true
-  },
-  {
     "id": "8b96441c1f6aaea7",
     "username": "fathur",
     "password": "fathur",
@@ -553,24 +504,10 @@
     "allowOffline": true
   },
   {
-    "id": "8cfa903979764f82",
-    "username": "asning",
-    "password": "asning",
-    "expiresAt": "2026-11-13",
-    "allowOffline": true
-  },
-  {
     "id": "8fdaa3834b5f634f",
     "username": "lutfi",
     "password": "clone",
     "expiresAt": "2030-12-17",
-    "allowOffline": true
-  },
-  {
-    "id": "96fda379901e128e",
-    "username": "umar",
-    "password": "umar",
-    "expiresAt": "2026-12-01",
     "allowOffline": true
   },
   {
@@ -585,13 +522,6 @@
     "username": "putra",
     "password": "bahar",
     "expiresAt": "3026-07-01",
-    "allowOffline": true
-  },
-  {
-    "id": "9acc088a70ad71d7",
-    "username": "driver",
-    "password": "siluman",
-    "expiresAt": "2026-12-17",
     "allowOffline": true
   },
   {
@@ -616,13 +546,6 @@
     "allowOffline": true
   },
   {
-    "id": "a5174a241f151fb3",
-    "username": "power2",
-    "password": "power2",
-    "expiresAt": "2026-11-21",
-    "allowOffline": true
-  },
-  {
     "id": "a68f2e486f705b23",
     "username": "yes",
     "password": "papa",
@@ -644,24 +567,10 @@
     "allowOffline": true
   },
   {
-    "id": "ab483671173efbe4",
-    "username": "eko",
-    "password": "eko",
-    "expiresAt": "2026-11-28",
-    "allowOffline": true
-  },
-  {
     "id": "ac3be8ed79c6cc37",
     "username": "aditya",
     "password": "aditya",
     "expiresAt": "2026-12-30",
-    "allowOffline": true
-  },
-  {
-    "id": "aeade67d5d1c369a",
-    "username": "adam",
-    "password": "adam",
-    "expiresAt": "2026-12-17",
     "allowOffline": true
   },
   {
@@ -672,24 +581,10 @@
     "allowOffline": true
   },
   {
-    "id": "b0b712f3ce0002f1",
-    "username": "dozeng",
-    "password": "dozeng",
-    "expiresAt": "2026-11-22",
-    "allowOffline": true
-  },
-  {
     "id": "b4bb177e5e35214f",
     "username": "quen",
     "password": "quen",
     "expiresAt": "2027-10-22",
-    "allowOffline": true
-  },
-  {
-    "id": "b7881ca67c030004",
-    "username": "hezron",
-    "password": "hezron",
-    "expiresAt": "2026-11-21",
     "allowOffline": true
   },
   {
@@ -746,13 +641,6 @@
     "username": "dion2",
     "password": "dion2",
     "expiresAt": "2027-10-20",
-    "allowOffline": true
-  },
-  {
-    "id": "c6343cd2a8c65738",
-    "username": "nino",
-    "password": "nino",
-    "expiresAt": "2026-11-30",
     "allowOffline": true
   },
   {
@@ -819,13 +707,6 @@
     "allowOffline": true
   },
   {
-    "id": "d101b4ca0cbe32cf",
-    "username": "yan",
-    "password": "diper",
-    "expiresAt": "2026-12-15",
-    "allowOffline": true
-  },
-  {
     "id": "d5bf54fa36e8ab4d",
     "username": "willy",
     "password": "willy",
@@ -837,13 +718,6 @@
     "username": "driver",
     "password": "driver",
     "expiresAt": "2026-12-30",
-    "allowOffline": true
-  },
-  {
-    "id": "da525315f78ced63",
-    "username": "purba",
-    "password": "purba",
-    "expiresAt": "2026-11-30",
     "allowOffline": true
   },
   {
@@ -914,13 +788,6 @@
     "username": "cuanki",
     "password": "cuanki",
     "expiresAt": "2030-12-28",
-    "allowOffline": true
-  },
-  {
-    "id": "f66065448b2c0aa4",
-    "username": "deep",
-    "password": "deep",
-    "expiresAt": "2026-12-15",
     "allowOffline": true
   },
   {
