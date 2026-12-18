@@ -14,13 +14,6 @@
     "allowOffline": true
   },
   {
-    "id": "03debb7f0be372b5",
-    "username": "quen",
-    "password": "quen",
-    "expiresAt": "2027-11-21",
-    "allowOffline": true
-  },
-  {
     "id": "0402961640065c9b",
     "username": "123",
     "password": "123",
@@ -242,13 +235,6 @@
     "username": "mrs",
     "password": "mrs",
     "expiresAt": "2026-12-25",
-    "allowOffline": true
-  },
-  {
-    "id": "36fa64d69f9c44a3",
-    "username": "audi",
-    "password": "audi",
-    "expiresAt": "2027-11-20",
     "allowOffline": true
   },
   {
@@ -581,24 +567,10 @@
     "allowOffline": true
   },
   {
-    "id": "b4bb177e5e35214f",
-    "username": "quen",
-    "password": "quen",
-    "expiresAt": "2027-10-22",
-    "allowOffline": true
-  },
-  {
     "id": "b78bdd17dd03fec3",
     "username": "gemblunk",
     "password": "gemblunk",
     "expiresAt": "2026-12-23",
-    "allowOffline": true
-  },
-  {
-    "id": "b7ece88572715100",
-    "username": "audi",
-    "password": "audi",
-    "expiresAt": "2027-09-09",
     "allowOffline": true
   },
   {
